@@ -205,3 +205,11 @@ through Git version control.
 
 This project uses separate branches
 to manage development changes.
+
+## Development
+
+LearnLoop is continuously improved
+through Git version control.
+
+This project uses separate branches
+to manage development changes.
