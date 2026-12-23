@@ -183,3 +183,4 @@ POST /api/courses/:id/enroll           POST /api/lessons/:lid/complete
 GET  /api/student/dashboard            GET /api/instructor/report
 ```
 
+This project is developed as part of my Software Configuration Management lab assignment.
