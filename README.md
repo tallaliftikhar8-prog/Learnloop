@@ -184,3 +184,15 @@ GET  /api/student/dashboard            GET /api/instructor/report
 ```
 
 This project is developed as part of my Software Configuration Management lab assignment.
+
+## Installation and Setup
+
+1. Clone the repository.
+2. Install project dependencies using npm install.
+3. Start the backend server.
+4. Start the frontend application.
+
+## Project Structure
+
+- client: Frontend application.
+- server: Backend application.
