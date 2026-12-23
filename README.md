@@ -196,3 +196,12 @@ This project is developed as part of my Software Configuration Management lab as
 
 - client: Frontend application.
 - server: Backend application.
+
+
+## Development
+
+LearnLoop is continuously improved
+through Git version control.
+
+This project uses separate branches
+to manage development changes.
